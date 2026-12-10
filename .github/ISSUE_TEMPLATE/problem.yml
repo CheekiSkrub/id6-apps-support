@@ -9,7 +9,7 @@ body:
     id: app
     attributes:
       label: App
-      description: Temp Dash, BoostDeck, WarmDeck, ShiftDeck, LaunchDeck, Engine Fault Codes, BEAMer, Bootmod3 Suite, ID6 App Manager or This website
+      description: Temp Dash, BoostDeck, WarmDeck, ShiftDeck, LaunchDeck, Engine Fault Codes, BEAMer, Bootmod3 Suite, MiDrive Manager or This website
     validations:
       required: true
   - type: textarea
