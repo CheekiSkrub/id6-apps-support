@@ -1,0 +1,14 @@
+[
+  {"name": "problem", "color": "d73a4a", "description": "Something is not working"},
+  {"name": "request", "color": "1c69d4", "description": "New feature or change"},
+  {"name": "app:TempDash", "color": "142330", "description": "Temp Dash"},
+  {"name": "app:BoostDeck", "color": "142330", "description": "BoostDeck"},
+  {"name": "app:WarmDeck", "color": "142330", "description": "WarmDeck"},
+  {"name": "app:ShiftDeck", "color": "142330", "description": "ShiftDeck"},
+  {"name": "app:LaunchDeck", "color": "142330", "description": "LaunchDeck"},
+  {"name": "app:EngineCodes", "color": "142330", "description": "Engine Fault Codes"},
+  {"name": "app:BEAMer", "color": "142330", "description": "BEAMer"},
+  {"name": "app:Bootmod3Suite", "color": "142330", "description": "Bootmod3 Suite"},
+  {"name": "app:AppManager", "color": "6cb6e6", "description": "ID6 App Manager"},
+  {"name": "app:Website", "color": "6cb6e6", "description": "The website"}
+]

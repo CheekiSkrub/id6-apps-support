@@ -1,0 +1,22 @@
+name: Request a feature
+description: An idea for a new app, a new reading or a change.
+labels: [request]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: Which app, or "New app"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like, and why?
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: Screen size
+      placeholder: 1280 × 480

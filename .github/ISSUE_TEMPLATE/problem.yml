@@ -1,0 +1,44 @@
+name: Report a problem
+description: An app, the App Manager or the website is not working as it should.
+labels: [problem]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Leave out your VIN, passwords and anything private.
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: Temp Dash, BoostDeck, WarmDeck, ShiftDeck, LaunchDeck, Engine Fault Codes, BEAMer, Bootmod3 Suite, ID6 App Manager or This website
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again
+  - type: input
+    id: screen
+    attributes:
+      label: Screen size
+      placeholder: 1280 × 480
+  - type: input
+    id: car
+    attributes:
+      label: Car and engine
+      placeholder: F82 M4, S55, DCT
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: 0.1.0
+  - type: textarea
+    id: report
+    attributes:
+      label: Report summary
+      description: Filled in by the website or the App Manager. Drag the id6-report .json file here to attach it.

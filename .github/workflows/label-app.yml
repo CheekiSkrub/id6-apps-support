@@ -1,0 +1,25 @@
+# Adds the app:<Id> label from the issue form's App field, so the website can list issues per app.
+name: Label by app
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  issues: write
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const body = context.payload.issue.body || '';
+            const m = body.match(/###\s*App\s*\n+([^\n]+)/i);
+            if (!m) return;
+            const v = m[1].trim().toLowerCase().replace(/[^a-z0-9]/g, '');
+            const ids = {tempdash:'TempDash', boostdeck:'BoostDeck', warmdeck:'WarmDeck', shiftdeck:'ShiftDeck',
+              launchdeck:'LaunchDeck', enginefaultcodes:'EngineCodes', enginecodes:'EngineCodes', beamer:'BEAMer',
+              bootmod3suite:'Bootmod3Suite', bootmod3:'Bootmod3Suite', id6appmanager:'AppManager', appmanager:'AppManager',
+              thiswebsite:'Website', website:'Website'};
+            const id = ids[v];
+            if (!id) return;
+            await github.rest.issues.addLabels({...context.repo, issue_number: context.issue.number, labels: ['app:' + id]});
