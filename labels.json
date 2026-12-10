@@ -9,6 +9,6 @@
   {"name": "app:EngineCodes", "color": "142330", "description": "Engine Fault Codes"},
   {"name": "app:BEAMer", "color": "142330", "description": "BEAMer"},
   {"name": "app:Bootmod3Suite", "color": "142330", "description": "Bootmod3 Suite"},
-  {"name": "app:AppManager", "color": "6cb6e6", "description": "ID6 App Manager"},
+  {"name": "app:AppManager", "color": "6cb6e6", "description": "MiDrive Manager"},
   {"name": "app:Website", "color": "6cb6e6", "description": "The website"}
 ]
